@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国自国精产_国产自主研发精品_国精产品推荐</title>
+<meta name="description" content="国自国精产专注国产自主研发精品，汇聚国精产品推荐、技术解析与品牌资讯，展示中国制造高端品质与自主创新实力。">
+<meta name="keywords" content="国自国精产,国产自主研发,国精产品,中国制造,自主品牌">
+<link rel="canonical" href="https://www.guoziguo.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国自国精产",
+  "url": "https://www.guoziguo.cn/",
+  "description": "国自国精产专注国产自主研发精品，汇聚国精产品推荐、技术解析与品牌资讯。",
+  "foundingDate": "2018",
+  "slogan": "国自国精产，匠心铸精品",
+  "address": {"@type": "PostalAddress", "addressCountry": "CN"}
+}
+</script>
+<style>
+:root{
+  --primary:#0f5a8a;
+  --primary-dark:#0a3f62;
+  --primary-light:#2e8bc0;
+  --accent:#e07b39;
+  --accent-soft:#fdf0e7;
+  --ink:#1c2b36;
+  --ink-soft:#4a5b68;
+  --line:#dbe5ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,90,138,.10);
+  --shadow-hover:0 14px 34px rgba(15,90,138,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s;}
+a:hover,a:focus{color:var(--accent);}
+ul{list-style:none;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:10px 18px;z-index:999;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+/* ---------- Header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark);display:flex;align-items:center;gap:9px;}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main-nav ul{display:flex;gap:6px;flex-wrap:wrap;}
+nav.main-nav a{
+  display:inline-block;padding:8px 13px;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--accent-soft);color:var(--primary-dark);}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:none;font-size:1.15rem;
+  padding:8px 14px;border-radius:9px;cursor:pointer;
+}
+.nav-toggle:focus{outline:3px solid var(--accent);outline-offset:2px;}
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#0f5a8a 0%,#1a7cad 55%,#2e8bc0 100%);
+  color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;bottom:-120px;width:360px;height:360px;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero::before{
+  content:"";position:absolute;left:-70px;top:-90px;width:260px;height:260px;
+  border-radius:50%;background:rgba(224,123,57,.18);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:2.35rem;line-height:1.3;font-weight:800;margin-bottom:16px;}
+.hero h1 span{color:#ffd9b8;}
+.hero p.lead{font-size:1.05rem;color:#e2f1fa;max-width:590px;margin-bottom:26px;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:10px;font-weight:600;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent);}
+.btn-primary:hover,.btn-primary:focus{background:#c9682a;color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,123,57,.35);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;}
+.hero-stats .stat strong{display:block;font-size:1.7rem;color:#ffd9b8;line-height:1.2;}
+.hero-stats .stat span{font-size:.86rem;color:#d3e8f3;}
+.hero-card{
+  background:rgba(255,255,255,.97);border-radius:18px;padding:22px;color:var(--ink);
+  box-shadow:0 20px 44px rgba(6,40,62,.28);
+}
+.hero-card h2{font-size:1.05rem;color:var(--primary-dark);margin-bottom:14px;border-left:4px solid var(--accent);padding-left:10px;}
+.hero-card ul li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-soft);}
+.hero-card ul li:last-child{border-bottom:none;}
+.hero-card ul li b{color:var(--primary);font-weight:700;}
+/* ---------- Section base ---------- */
+section{padding:62px 0;}
+.section-head{max-width:760px;margin-bottom:36px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  background:var(--accent-soft);padding:4px 12px;border-radius:20px;font-weight:700;margin-bottom:12px;
+}
+.section-head h2{font-size:1.75rem;color:var(--primary-dark);line-height:1.35;margin-bottom:12px;}
+.section-head p{color:var(--ink-soft);font-size:.98rem;}
+/* ---------- Product grid ---------- */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.product-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.product-card:hover,.product-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.product-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.product-body{padding:20px;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:20px;
+  background:#e6f2f9;color:var(--primary-dark);font-weight:600;margin-bottom:10px;align-self:flex-start;
+}
+.product-body h3{font-size:1.12rem;color:var(--primary-dark);margin-bottom:8px;}
+.product-body p{font-size:.92rem;color:var(--ink-soft);flex:1;margin-bottom:16px;}
+.card-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:8px;
+  padding:6px 12px;font-size:.85rem;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:5px;
+}
+.mini-btn:hover,.mini-btn:focus{border-color:var(--primary-light);color:var(--primary);background:#f1f8fc;}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c9682a;}
+.mini-btn.saved{background:#e6f2f9;border-color:var(--primary-light);color:var(--primary-dark);}
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px;align-items:center;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:20px;padding:7px 16px;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.filter-bar .chip:hover{border-color:var(--primary-light);color:var(--primary);}
+.filter-bar .chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.search-wrap{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap;}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:9px;padding:8px 14px;font-size:.9rem;min-width:200px;
+  color:var(--ink);background:#fff;
+}
+.search-wrap input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(46,139,192,.18);}
+.search-wrap button{
+  border:none;background:var(--primary);color:#fff;border-radius:9px;padding:8px 18px;font-size:.9rem;cursor:pointer;
+}
+.search-wrap button:hover{background:var(--primary-dark);}
+.filter-empty{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);margin-top:8px;
+}
+/* ---------- Tech / analysis split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;}
+.tech-list{margin-top:20px;display:grid;gap:16px;}
+.tech-item{background:#fff;border-radius:12px;padding:16px 18px;border-left:4px solid var(--primary-light);box-shadow:var(--shadow);}
+.tech-item h3{font-size:1.02rem;color:var(--primary-dark);margin-bottom:5px;}
+.tech-item p{font-size:.9rem;color:var(--ink-soft);}
+/* ---------- Timeline ---------- */
+.timeline{border-left:3px solid var(--line);margin-left:10px;padding-left:26px;display:grid;gap:26px;}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:6px;width:13px;height:13px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);
+}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.tl-item h3{font-size:1.05rem;color:var(--primary-dark);margin:4px 0 6px;}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);}
+/* ---------- News ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.news-card{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line);box-shadow:var(--shadow);transition:box-shadow .25s,transform .25s;}
+.news-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.news-card time{font-size:.8rem;color:var(--primary-light);font-weight:600;}
+.news-card h3{font-size:1.06rem;color:var(--primary-dark);margin:7px 0 8px;}
+.news-card p{font-size:.9rem;color:var(--ink-soft);}
+.news-more{display:inline-block;margin-top:12px;font-size:.86rem;font-weight:600;color:var(--primary);}
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:920px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:1rem;
+  font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:focus{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-a p{padding:0 0 18px;color:var(--ink-soft);font-size:.93rem;}
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));color:#fff;
+  border-radius:20px;padding:46px 34px;text-align:center;box-shadow:var(--shadow-hover);
+}
+.cta h2{font-size:1.65rem;margin-bottom:12px;}
+.cta p{color:#d9edf7;max-width:620px;margin:0 auto 24px;}
+/* ---------- Footer ---------- */
+footer.site-footer{background:#0d2f45;color:#b9cfdd;padding:52px 0 26px;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px;}
+footer .logo{color:#fff;margin-bottom:12px;}
+footer .logo .dot{background:var(--accent);}
+footer p{color:#9db8c9;font-size:.88rem;line-height:1.8;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;}
+footer ul li{margin-bottom:9px;}
+footer ul a{color:#9db8c9;}
+footer ul a:hover,footer ul a:focus{color:var(--accent);}
+.copy-bar{border-top:1px solid rgba(255,255,255,.13);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#7fa0b4;font-size:.82rem;}
+/* ---------- Back to top ---------- */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,90,138,.35);opacity:0;visibility:hidden;transition:all .3s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent);}
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:#0d2f45;color:#fff;padding:11px 22px;border-radius:10px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);}
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px;}
+  .hero h1{font-size:2rem;}
+  .product-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:46px 0;}
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    display:none;position:absolute;top:66px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(15,90,138,.12);padding:14px 4%;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:2px;}
+  nav.main-nav a{display:block;padding:11px 12px;font-size:1rem;}
+  .hero{padding:48px 0 54px;}
+  .hero h1{font-size:1.62rem;}
+  .hero p.lead{font-size:.96rem;}
+  .hero-stats{gap:18px;}
+  .hero-stats .stat strong{font-size:1.35rem;}
+  .product-grid{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:34px 20px;}
+  .cta h2{font-size:1.35rem;}
+  .section-head h2{font-size:1.4rem;}
+  .copy-bar{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>国自国精产</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#products">国精产品</a></li>
+        <li><a href="#tech">自主技术</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">国自国精产：以自主创新铸就<span>国产精品</span></h1>
+        <p class="lead">国自国精产聚焦国产自主研发的高品质产品，从核心材料到关键工艺全程自主可控，用严苛标准打磨每一件国精产品，让中国制造在精密与可靠之间持续进阶。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#products">浏览国精产品</a>
+          <a class="btn btn-ghost" href="#tech">了解自主技术</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>36</strong><span>项自主核心技术</span></div>
+          <div class="stat"><strong>99.6%</strong><span>批次合格率</span></div>
+          <div class="stat"><strong>120+</strong><span>合作研发机构</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="国精产品速览">
+        <h2>国精产品速览</h2>
+        <ul>
+          <li><span>精工结构件系列</span><b>2026</b></li>
+          <li><span>自主控制模组</span><b>量产中</b></li>
+          <li><span>高耐受复合材料</span><b>已认证</b></li>
+          <li><span>智能检测平台</span><b>迭代 4.0</b></li>
+          <li><span>全国服务网点</span><b>86 城</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">国精产品</span>
+        <h2 id="products-title">国自国精产精选产品矩阵</h2>
+        <p>围绕精密制造、自主控制与绿色材料三条主线，国自国精产构建了覆盖研发、生产与服务的完整产品矩阵。每一款国精产品都经过多轮工况验证，兼顾性能表现与长期可靠性。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="precision">精密结构</button>
+        <button class="chip" data-filter="control">自主控制</button>
+        <button class="chip" data-filter="material">绿色材料</button>
+        <div class="search-wrap">
+          <input type="search" id="productSearch" placeholder="搜索国精产品名称…" aria-label="搜索国精产品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-cat="precision" data-name="精工结构件系列">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="国自国精产精工结构件系列产品展示" loading="lazy">
+          <div class="product-body">
+            <span class="tag">精密结构</span>
+            <h3>精工结构件系列</h3>
+            <p>采用自主设计的微米级加工路径，结构件在高温与高频振动环境中保持稳定形变，广泛适配高端装备与精密仪器。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="control" data-name="自主控制模组">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="国自国精产自主控制模组在实验室调试现场" loading="lazy">
+          <div class="product-body">
+            <span class="tag">自主控制</span>
+            <h3>自主控制模组</h3>
+            <p>从底层算法到控制芯片实现自主适配，响应延迟低于行业平均水平，为国产自动化产线提供稳定可靠的国精产品方案。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="material" data-name="高耐受复合材料">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="国自国精产高耐受复合材料样品近景" loading="lazy">
+          <div class="product-body">
+            <span class="tag">绿色材料</span>
+            <h3>高耐受复合材料</h3>
+            <p>以可回收基材为基础，通过多层复合工艺提升耐蚀与抗疲劳性能，是国自国精产在绿色制造方向的重要成果。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">74</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="control" data-name="智能检测平台">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="国自国精产智能检测平台运行界面" loading="lazy">
+          <div class="product-body">
+            <span class="tag">自主控制</span>
+            <h3>智能检测平台 4.0</h3>
+            <p>融合视觉识别与数据闭环，可在产线端完成毫秒级判定，帮助使用方把质量控制前移，减少后段返工损耗。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">152</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="precision" data-name="微精密传动组件">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="国自国精产微精密传动组件装配细节" loading="lazy">
+          <div class="product-body">
+            <span class="tag">精密结构</span>
+            <h3>微精密传动组件</h3>
+            <p>针对小型化设备开发，齿隙控制与噪音抑制同步优化，让国产精密部件在消费级与工业级场景都能稳定发挥。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="material" data-name="低碳封装材料">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt="国自国精产低碳封装材料检测场景" loading="lazy">
+          <div class="product-body">
+            <span class="tag">绿色材料</span>
+            <h3>低碳封装材料</h3>
+            <p>在封装环节引入低碳配方，兼顾绝缘性能与散热效率，为国产电子制造提供更可持续的材料选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">63</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有找到匹配的国精产品，请尝试其他关键词。</div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section id="tech" aria-labelledby="tech-title">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">自主技术</span>
+          <h2 id="tech-title">国自国精产的技术底座</h2>
+          <p>自主可控不是一句口号，而是贯穿设计、验证与量产的系统工程。国自国精产把研发投入沉淀为可复用的技术模块，让每一代国精产品都能在既有基础上稳步跃升。</p>
+        </div>
+        <div class="tech-list">
+          <div class="tech-item">
+            <h3>材料自研体系</h3>
+            <p>建立从配方筛选到批量稳定性的完整验证链，关键材料不再依赖外部供应，缩短了迭代周期。</p>
+          </div>
+          <div class="tech-item">
+            <h3>工艺参数库</h3>
+            <p>沉淀多行业工况数据，形成可查询的工艺参数库，新项目导入平均周期缩短约三成。</p>
+          </div>
+          <div class="tech-item">
+            <h3>全流程质量追溯</h3>
+            <p>以批次为单位记录关键节点数据，出现异常时可快速定位环节，保障国精产品的稳定性口碑。</p>
+          </div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="国自国精产自主技术研发与数据网络示意" loading="lazy">
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">发展历程</span>
+        <h2 id="journey-title">国自国精产的成长轨迹</h2>
+        <p>从一间联合实验室到覆盖多地的研发协作网络，国自国精产始终围绕自主创新与精品制造两条主线稳步前行。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2018">2018 年</time>
+          <h3>联合实验室成立</h3>
+          <p>国自国精产以产学研协作方式起步，首期聚焦精密结构与基础材料，完成多项关键工艺的原型验证。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2021">2021 年</time>
+          <h3>自主控制模组量产</h3>
+          <p>控制系统实现软硬件自主适配，国精产品首次进入自动化产线规模化应用，稳定性得到实际工况检验。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2023">2023 年</time>
+          <h3>绿色材料方向落地</h3>
+          <p>高耐受复合材料与低碳封装材料相继完成认证，国自国精产在可持续制造方向形成新的产品支点。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026">2026 年</time>
+          <h3>智能检测平台 4.0 发布</h3>
+          <p>检测平台完成第四代迭代，视觉识别与数据闭环能力进一步提升，为国产精品的质量一致性提供支撑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌资讯</span>
+        <h2 id="news-title">国自国精产近期动态</h2>
+        <p>关注研发进展、行业观察与合作动向，及时了解国精产品的最新状态。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>精工结构件完成新一轮工况验证</h3>
+          <p>本轮验证覆盖高低温循环与长周期振动条件，结构件形变控制表现稳定，为后续规模化交付提供了数据支撑，也体现了国自国精产对可靠性的持续投入。</p>
+          <a class="news-more" href="#products">查看相关产品 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>自主控制模组适配多类产线</h3>
+          <p>通过接口标准化与算法适配，控制模组在多种产线环境中完成部署，缩短了调试时间，也让国精产品在柔性制造场景中更具通用性。</p>
+          <a class="news-more" href="#products">查看相关产品 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-09-15">2026 年 9 月 15 日</time>
+          <h3>绿色材料联合研究计划启动</h3>
+          <p>国自国精产与多家材料研究机构共同启动低碳配方研究计划，目标是在保持性能的前提下进一步降低制造环节的能耗与材料损耗。</p>
+          <a class="news-more" href="#tech">了解技术方向 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-08-06">2026 年 8 月 6 日</time>
+          <h3>智能检测平台开放试用通道</h3>
+          <p>平台面向合作方开放试用，提供从数据接入到判定规则配置的完整引导，帮助使用方更快建立产线端的质量闭环。</p>
+          <a class="news-more" href="#contact">咨询试用 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于国自国精产，你可能想了解</h2>
+        <p>以下问题整理自合作方与用户的常见咨询，帮助你更快理解国精产品的定位与使用方式。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国自国精产的产品主要面向哪些场景？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>国精产品覆盖精密制造、自动化控制与绿色材料等方向，既服务工业级产线，也可根据需求适配科研与检测场景。具体选型建议结合实际工况沟通确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断某一款国精产品是否适合我的项目？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>建议先明确环境条件、精度要求与持续运行时长三个关键维度，再对照产品说明中的参数区间进行评估。若仍不确定，可通过联系表单提交需求，我们会给出选型参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国自国精产在质量控制上有哪些做法？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>从原材料入库到成品出厂设置多道检验节点，关键工序数据按批次留存，配合智能检测平台完成产线端判定，形成可追溯的质量记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持定制化开发？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>在标准产品之外，国自国精产可针对特殊结构与接口需求提供定制方案，通常会先进行可行性评估，再确定开发周期与验证计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从哪里可以获取产品资料？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可在本页产品区收藏感兴趣的产品，或通过页面下方的联系入口提交需求，我们会提供对应的参数说明与应用建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contact-title">与国自国精产一起，把国产精品做得更扎实</h2>
+        <p>无论你是正在寻找可靠的国精产品，还是希望参与联合研发，都欢迎留下需求。我们会在两个工作日内给出回应。</p>
+        <div class="hero-btns" style="justify-content:center;">
+          <a class="btn btn-primary" href="#products">再次浏览产品</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="dot"></span>国自国精产</div>
+        <p>国自国精产专注国产自主研发精品，以精密制造、自主控制与绿色材料为核心方向，持续打磨值得信赖的国精产品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#products">国精产品</a></li>
+          <li><a href="#tech">自主技术</a></li>
+          <li><a href="#journey">发展历程</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作咨询：hezuo@guoziguo.cn</li>
+          <li>媒体联络：media@guoziguo.cn</li>
+          <li>服务时间：周一至周五 9:00–18:00</li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-bar">
+      <span>© 2026 国自国精产 · 国产自主研发精品展示</span>
+      <span>本页内容用于品牌信息展示与技术交流</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.product-card'));
+  var empty = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('productSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var textOk = q === '' || name.indexOf(q) !== -1;
+      if(catOk && textOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(empty.style.display === 'block'){ showToast('未找到匹配的国精产品'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    likeBtn.addEventListener('click', function(){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      likeBtn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      if(liked){ showToast('已为「' + card.getAttribute('data-name') + '」点赞'); }
+    });
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该产品' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
